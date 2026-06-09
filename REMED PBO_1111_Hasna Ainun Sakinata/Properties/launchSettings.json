@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "REMED PBO_1111_Hasna Ainun Sakinata": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
